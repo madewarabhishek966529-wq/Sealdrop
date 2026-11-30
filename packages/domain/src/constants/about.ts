@@ -34,7 +34,9 @@ const discordLink: CommunityLink = {
 }
 const xLink: CommunityLink = { key: 'x', labelKey: 'settings:rows.x', url: xUrl }
 
-export const communityLinks: CommunityLink[] = [discordLink, githubLink, xLink]
+export const communityLinks: CommunityLink[] = [discordLink, githubLink, xLink].filter(
+  (link) => Boolean(link.url)
+)
 
 export const aboutLinkGroups: AboutLink[][] = [
   [
@@ -49,3 +51,5 @@ export const aboutLinkGroups: AboutLink[][] = [
     { key: 'terms', labelKey: 'settings:rows.terms', url: termsOfServiceUrl }
   ]
 ]
+  .map((group) => group.filter((link) => Boolean(link.url)))
+  .filter((group) => group.length > 0)

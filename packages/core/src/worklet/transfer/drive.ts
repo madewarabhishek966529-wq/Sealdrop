@@ -6,8 +6,8 @@ import {
   type ChunkHeader,
   type ControlMessage,
   type DriveChannel
-} from '@altersend/drive'
-import { DRIVE_PROTOCOL, chunkEncoding, type ChunkFrame } from '@altersend/drive/transport'
+} from '@sealdrop/drive'
+import { DRIVE_PROTOCOL, chunkEncoding, type ChunkFrame } from '@sealdrop/drive/transport'
 import { isOfficialRelayHost, proToken } from '../relay/config'
 import { RateLimiter } from './rate-limiter'
 import { remoteHostOf } from './utils'

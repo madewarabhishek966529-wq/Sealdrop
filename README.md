@@ -192,7 +192,7 @@ See [docs/architecture.md](docs/architecture.md) for data flow and inter-process
 
 ### Internationalization
 
-Desktop and mobile share translation catalogs through `@altersend/locales`, currently covering 13 locales. See [docs/i18n.md](docs/i18n.md) for the translation workflow.
+Desktop and mobile share translation catalogs through `@sealdrop/locales`, currently covering 13 locales. See [docs/i18n.md](docs/i18n.md) for the translation workflow.
 
 ### Tech stack
 

@@ -5,16 +5,16 @@ package = JSON.parse(File.read(File.join(__dir__, '..', 'package.json')))
 Pod::Spec.new do |s|
   s.name           = 'TransferService'
   s.version        = package['version']
-  s.summary        = 'Keeps AlterSend transfers running while the app is backgrounded'
+  s.summary        = 'Keeps Sealdrop transfers running while the app is backgrounded'
   s.description    = s.summary
   s.license        = 'Apache-2.0'
-  s.author         = 'AlterSend'
-  s.homepage       = 'https://altersend.com'
+  s.author         = 'Sealdrop'
+  s.homepage       = 'https://github.com/madewarabhishek966529-wq/Sealdrop'
   s.platforms      = {
     :ios => '15.1'
   }
   s.swift_version  = '5.9'
-  s.source         = { git: 'https://github.com/denislupookov/altersend.git' }
+  s.source         = { git: 'https://github.com/madewarabhishek966529-wq/Sealdrop.git' }
   s.static_framework = true
 
   s.dependency 'ExpoModulesCore'

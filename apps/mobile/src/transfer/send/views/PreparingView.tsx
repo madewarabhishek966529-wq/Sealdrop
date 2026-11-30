@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
-import { WaitingState } from '@altersend/components'
-import { SendIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { WaitingState } from '@sealdrop/components'
+import { SendIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 
 export function PreparingView() {
   const { t } = useTranslation(['send'])

@@ -9,10 +9,10 @@ import {
   UserIcon,
   WaypointsIcon,
   type IconProps
-} from '@altersend/components/icons'
-import { loadPeers, useSubscriptionStore } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
-import { ListItem, Modal } from '@altersend/components'
+} from '@sealdrop/components/icons'
+import { loadPeers, useSubscriptionStore } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
+import { ListItem, Modal } from '@sealdrop/components'
 import { DevicesSection } from './sections/DevicesSection'
 import { GeneralSection } from './sections/GeneralSection'
 import { LanguageSection } from './sections/LanguageSection'

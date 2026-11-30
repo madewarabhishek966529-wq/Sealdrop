@@ -1,6 +1,6 @@
-import { WaitingState } from '@altersend/components'
-import { GlobeIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { WaitingState } from '@sealdrop/components'
+import { GlobeIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import type { AccountPhaseProps } from './types'
 
 export function CheckoutWaitingStatus({ model, errorText }: AccountPhaseProps) {

@@ -1,4 +1,4 @@
-import type { OnboardingStepKind } from '@altersend/domain'
+import type { OnboardingStepKind } from '@sealdrop/domain'
 import deviceFrame from '../../../../assets/onboarding/android-device-frame.png'
 import sendDemoPoster from '../../../../assets/onboarding/android-send-demo-poster.png'
 import sendDemoVideo from '../../../../assets/onboarding/android-send-demo.mp4'

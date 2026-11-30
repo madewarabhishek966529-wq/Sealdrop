@@ -1,6 +1,6 @@
-import { StatusState } from '@altersend/components'
-import { getConnectFailureStatus, type ConnectFailureCode } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { StatusState } from '@sealdrop/components'
+import { getConnectFailureStatus, type ConnectFailureCode } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 
 interface ConnectFailureViewProps {
   code: ConnectFailureCode

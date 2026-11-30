@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { LinkCard, LinkRow, getFontFamilyCssVariables, useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
+import { LinkCard, LinkRow, getFontFamilyCssVariables, useTheme } from '@sealdrop/components'
+import { CheckIcon } from '@sealdrop/components/icons'
 import {
   LOCALE_OPTIONS,
   changeI18nLanguage,
@@ -10,7 +10,7 @@ import {
   useTranslation,
   type LocaleOption,
   type LocalePreference
-} from '@altersend/locales'
+} from '@sealdrop/locales'
 import {
   getSavedLocalePreference,
   setSavedLocalePreference

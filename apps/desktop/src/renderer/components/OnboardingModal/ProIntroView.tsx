@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Button } from '@altersend/components'
+import { Button } from '@sealdrop/components'
 import {
   CodeIcon,
   DiscordIcon,
@@ -7,9 +7,9 @@ import {
   GlobeIcon,
   HeartIcon,
   XIcon
-} from '@altersend/components/icons'
-import { communityLinks, type CommunityLinkKey } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/components/icons'
+import { communityLinks, type CommunityLinkKey } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { bridgeApi } from '../../api/bridgeApi'
 import { PageHeading } from './PageHeading'
 import { VisualCard } from './VisualCard'

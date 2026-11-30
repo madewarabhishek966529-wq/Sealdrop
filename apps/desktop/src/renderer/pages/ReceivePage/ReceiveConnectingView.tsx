@@ -1,6 +1,6 @@
-import { ExternalLink, StatusState } from '@altersend/components'
-import { useConnectingStatus } from '@altersend/domain'
-import { Trans, useTranslation } from '@altersend/locales'
+import { ExternalLink, StatusState } from '@sealdrop/components'
+import { useConnectingStatus } from '@sealdrop/domain'
+import { Trans, useTranslation } from '@sealdrop/locales'
 import { openSettingsPanel } from '../../components/Settings'
 
 export function ReceiveConnectingView() {

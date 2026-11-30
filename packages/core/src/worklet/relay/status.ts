@@ -2,7 +2,7 @@ import Protomux from 'protomux'
 import c from 'compact-encoding'
 import { allRelaysBusy, markRelayBusy } from './config'
 
-const PROTOCOL = 'altersend-relay-status'
+const PROTOCOL = 'sealdrop-relay-status'
 
 function parseState(raw: string): string | null {
   try {

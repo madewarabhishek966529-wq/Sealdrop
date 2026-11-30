@@ -15,7 +15,7 @@ final class BackgroundAssertion {
   func begin() {
     guard taskId == .invalid else { return }
 
-    taskId = UIApplication.shared.beginBackgroundTask(withName: "AlterSend.transfer") { [weak self] in
+    taskId = UIApplication.shared.beginBackgroundTask(withName: "Sealdrop.transfer") { [weak self] in
       self?.expire()
     }
   }

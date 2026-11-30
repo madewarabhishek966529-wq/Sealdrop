@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Button } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@sealdrop/components'
+import { useTranslation } from '@sealdrop/locales'
 import { SectionShell } from '../SectionShell'
 import { PurchaseSuccessContent } from './PurchaseSuccessContent'
 import { SavedCodeDialog } from './SavedCodeDialog'

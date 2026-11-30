@@ -1,6 +1,6 @@
 import type { ReactElement } from 'react'
 import { Pressable, StyleSheet, View } from 'react-native'
-import { Button, useTheme } from '@altersend/components'
+import { Button, useTheme } from '@sealdrop/components'
 import {
   CodeIcon,
   DiscordIcon,
@@ -8,9 +8,9 @@ import {
   GlobeIcon,
   HeartIcon,
   XIcon
-} from '@altersend/components/icons'
-import { communityLinks, type CommunityLinkKey } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/components/icons'
+import { communityLinks, type CommunityLinkKey } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { Layout } from '@/src/components'
 import { Text } from '@/src/components/ThemedText'
 import { DismissRow } from './DismissRow'

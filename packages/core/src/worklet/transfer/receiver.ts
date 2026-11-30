@@ -4,7 +4,7 @@ import {
   firstFreePath,
   type Bitmap,
   type DriveChannel
-} from '@altersend/drive'
+} from '@sealdrop/drive'
 import {
   type AbortLike,
   getDirname,

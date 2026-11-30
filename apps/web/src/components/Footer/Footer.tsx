@@ -1,4 +1,4 @@
-import { ExternalLink } from '@altersend/components'
+import { ExternalLink } from '@sealdrop/components'
 import {
   discordUrl,
   downloadUrl,
@@ -7,8 +7,8 @@ import {
   supportEmail,
   termsOfServiceUrl,
   xUrl
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { BLOCK_WIDTH } from '../Card'
 
 const XGlyph = () => (
@@ -33,7 +33,7 @@ const SOCIALS = [
   { href: xUrl, label: 'X', glyph: <XGlyph /> },
   { href: githubUrl, label: 'GitHub', glyph: <GithubGlyph /> },
   { href: discordUrl, label: 'Discord', glyph: <DiscordGlyph /> }
-]
+].filter((social) => Boolean(social.href))
 
 export function Footer() {
   const { t } = useTranslation(['web'])
@@ -43,11 +43,17 @@ export function Footer() {
       className={`mt-auto flex ${BLOCK_WIDTH} flex-col items-start gap-5 pt-6 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:pt-14`}
     >
       <div className='flex min-w-0 flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-text-faint'>
-        <span>© {new Date().getFullYear()} AlterSend</span>
-        <ExternalLink href={downloadUrl}>{t('web:footer.getApp')}</ExternalLink>
-        <ExternalLink href={privacyPolicyUrl}>{t('web:footer.privacy')}</ExternalLink>
-        <ExternalLink href={termsOfServiceUrl}>{t('web:footer.terms')}</ExternalLink>
-        <ExternalLink href={`mailto:${supportEmail}`}>{t('web:footer.help')}</ExternalLink>
+        <span>© {new Date().getFullYear()} Sealdrop</span>
+        {downloadUrl ? <ExternalLink href={downloadUrl}>{t('web:footer.getApp')}</ExternalLink> : null}
+        {privacyPolicyUrl ? (
+          <ExternalLink href={privacyPolicyUrl}>{t('web:footer.privacy')}</ExternalLink>
+        ) : null}
+        {termsOfServiceUrl ? (
+          <ExternalLink href={termsOfServiceUrl}>{t('web:footer.terms')}</ExternalLink>
+        ) : null}
+        {supportEmail ? (
+          <ExternalLink href={`mailto:${supportEmail}`}>{t('web:footer.help')}</ExternalLink>
+        ) : null}
       </div>
 
       <div className='flex shrink-0 items-center gap-4 self-end text-text-faint sm:self-auto'>

@@ -7,16 +7,16 @@ import {
   rowKey,
   ToggleSwitch,
   useTheme
-} from '@altersend/components'
-import { ArrowLeftIcon, CheckIcon, DownloadIcon, PlayIcon } from '@altersend/components/icons'
+} from '@sealdrop/components'
+import { ArrowLeftIcon, CheckIcon, DownloadIcon, PlayIcon } from '@sealdrop/components/icons'
 import {
   formatTransferRate,
   getDownloadRowLabels,
   getPrimaryDownloadLabel,
   useCopiedFlag
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import { useEffect, useState } from 'react'
-import { useTranslation } from '@altersend/locales'
+import { useTranslation } from '@sealdrop/locales'
 import {
   BLOCK_WIDTH,
   Card,

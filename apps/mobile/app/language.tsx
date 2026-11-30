@@ -8,9 +8,9 @@ import {
   type LocaleOption,
   type LocalePreference,
   type SupportedLocaleCode
-} from '@altersend/locales'
-import { LinkCard, LinkRow, getNativeFontFamilyName, useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
+} from '@sealdrop/locales'
+import { LinkCard, LinkRow, getNativeFontFamilyName, useTheme } from '@sealdrop/components'
+import { CheckIcon } from '@sealdrop/components/icons'
 import { Layout } from '@/src/components'
 import {
   getLocalePreferenceSnapshot,

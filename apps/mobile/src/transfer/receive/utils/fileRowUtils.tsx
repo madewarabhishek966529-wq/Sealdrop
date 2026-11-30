@@ -1,8 +1,8 @@
 import React from 'react'
 import { Platform, Pressable, StyleSheet } from 'react-native'
-import { getFileKind, useTheme } from '@altersend/components'
-import { formatFileSize, type DownloadItemState } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { getFileKind, useTheme } from '@sealdrop/components'
+import { formatFileSize, type DownloadItemState } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { Text } from '@/src/components/ThemedText'
 
 type Translate = ReturnType<typeof useTranslation>['t']

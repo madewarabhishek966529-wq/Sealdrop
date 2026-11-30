@@ -1,5 +1,5 @@
 {
-  "appId": "com.altersend.desktop",
+  "appId": "com.sealdrop.desktop",
   "electronVersion": "40.10.0",
   "electronDownload": {
     "cache": ".electron-dist"
@@ -20,12 +20,12 @@
     "!**/node_modules/expo-*/**"
   ],
   "linux": {
-    "executableName": "altersend",
+    "executableName": "sealdrop",
     "icon": "build/icon.png",
     "target": ["AppImage"],
     "artifactName": "${productName}-${arch}.${ext}",
     "category": "Network;FileTransfer",
-    "mimeTypes": ["application/octet-stream", "inode/directory", "x-scheme-handler/altersend"]
+    "mimeTypes": ["application/octet-stream", "inode/directory", "x-scheme-handler/sealdrop"]
   },
   "toolsets": {
     "appimage": "1.0.2"

@@ -4,12 +4,12 @@
     "outDir": "../dist",
     "rootDir": ".",
     "paths": {
-      "@altersend/core": ["../../../packages/core/dist"],
-      "@altersend/domain": ["../../../packages/domain/dist"],
-      "@altersend/components": ["../../../packages/components/dist"],
-      "@altersend/components/icons": ["../../../packages/components/dist/icons"],
-      "@altersend/components/theme": ["../../../packages/components/dist/theme"],
-      "@altersend/components/theme/raw": ["../../../packages/components/dist/theme/tokens.raw"]
+      "@sealdrop/core": ["../../../packages/core/dist"],
+      "@sealdrop/domain": ["../../../packages/domain/dist"],
+      "@sealdrop/components": ["../../../packages/components/dist"],
+      "@sealdrop/components/icons": ["../../../packages/components/dist/icons"],
+      "@sealdrop/components/theme": ["../../../packages/components/dist/theme"],
+      "@sealdrop/components/theme/raw": ["../../../packages/components/dist/theme/tokens.raw"]
     }
   },
   "include": ["./electron/**/*", "./workers/**/*", "./types.d.ts"]

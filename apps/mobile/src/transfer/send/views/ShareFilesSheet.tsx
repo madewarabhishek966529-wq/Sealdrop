@@ -1,14 +1,14 @@
 import { ScrollView, StyleSheet } from 'react-native'
-import { LinkRow, useTheme } from '@altersend/components'
-import { MessageSquareIcon } from '@altersend/components/icons'
+import { LinkRow, useTheme } from '@sealdrop/components'
+import { MessageSquareIcon } from '@sealdrop/components/icons'
 import {
   formatFileSize,
   formatItemsCount,
   formatTextSnippetPreview,
   type FileRow,
   type TextRow
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { BottomSheet } from '@/src/components'
 
 interface ShareFilesSheetProps {

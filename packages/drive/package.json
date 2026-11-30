@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/drive",
+  "name": "@sealdrop/drive",
   "version": "2.1.0",
   "type": "module",
   "main": "./dist/native.js",
@@ -33,10 +33,10 @@
   },
   "private": true,
   "license": "Apache-2.0",
-  "author": "AlterSend",
+  "author": "Sealdrop",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/denislupookov/altersend.git"
+    "url": "git+https://github.com/madewarabhishek966529-wq/Sealdrop.git"
   },
   "scripts": {
     "test": "vitest run",

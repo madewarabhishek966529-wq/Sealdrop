@@ -1,12 +1,12 @@
-import { AccountCodeCard, SuccessBurst, useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { AccountCodeCard, SuccessBurst, useTheme } from '@sealdrop/components'
+import { CheckIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import {
   ACCOUNT_CODE_FILE_NAME,
   accountCodeFile,
   formatAccountCode,
   useCopiedFlag
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import { bridgeApi } from '../../../../api/bridgeApi'
 import type { AccountPhaseProps } from './types'
 

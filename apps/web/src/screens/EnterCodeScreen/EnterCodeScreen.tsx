@@ -1,7 +1,7 @@
 import type { ChangeEvent } from 'react'
-import { Button, Input } from '@altersend/components'
-import { ClipboardIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, Input } from '@sealdrop/components'
+import { ClipboardIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import { Card, ScreenIntro, SentWithBanner } from '../../components'
 import { useIsCompact } from '../../useIsCompact'
 

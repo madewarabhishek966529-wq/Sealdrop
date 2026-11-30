@@ -8,20 +8,20 @@ import {
   getSystemTheme,
   resolveThemePreference,
   type ThemePreference
-} from '@altersend/components'
+} from '@sealdrop/components'
 import {
   getLocaleFontFamily,
   initI18n,
   isSupportedLocaleCode,
   resolveLocalePreference,
   useTranslation
-} from '@altersend/locales'
+} from '@sealdrop/locales'
 import {
   bindTransferApi,
   startBackgroundReconnectEffect,
   startDownloadRetryEffect,
   startPeerWatchdog
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import App from './App.js'
 import { bridgeApi, hasBridge } from './api/bridgeApi'
 import { startDeepLinkHandler } from './lifecycle/deepLinkHandler'

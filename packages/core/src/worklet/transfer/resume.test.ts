@@ -324,7 +324,7 @@ describe('losing the sender', () => {
     const { callbacks, errors } = collect()
 
     await new TransferReceiver().downloadFiles([request('f1')], callbacks, async () => {
-      throw new Error('Sender is running an older version of AlterSend and needs to update')
+      throw new Error('Sender is running an older version of Sealdrop and needs to update')
     })
 
     expect(errors[0].resumable).toBe(false)

@@ -10,16 +10,16 @@
     "allowJs": true,
     "moduleSuffixes": [".web", ""],
     "paths": {
-      "@altersend/core": ["./src/stubs/altersend-core.ts"],
-      "@altersend/core/topic-auth": ["../../packages/core/src/worklet/transfer/topic-auth.ts"],
-      "@altersend/core/protocol": ["../../packages/core/src/worklet/transfer/protocol.ts"],
-      "@altersend/drive": ["../../packages/drive/src/index.ts"],
-      "@altersend/drive/transport": ["../../packages/drive/src/transport.ts"],
-      "@altersend/domain": ["../../packages/domain/src"],
-      "@altersend/locales": ["../../packages/locales/src"],
-      "@altersend/components": ["../../packages/components/src"],
-      "@altersend/components/icons": ["../../packages/components/src/icons"],
-      "@altersend/components/theme": ["../../packages/components/src/theme"]
+      "@sealdrop/core": ["./src/stubs/sealdrop-core.ts"],
+      "@sealdrop/core/topic-auth": ["../../packages/core/src/worklet/transfer/topic-auth.ts"],
+      "@sealdrop/core/protocol": ["../../packages/core/src/worklet/transfer/protocol.ts"],
+      "@sealdrop/drive": ["../../packages/drive/src/index.ts"],
+      "@sealdrop/drive/transport": ["../../packages/drive/src/transport.ts"],
+      "@sealdrop/domain": ["../../packages/domain/src"],
+      "@sealdrop/locales": ["../../packages/locales/src"],
+      "@sealdrop/components": ["../../packages/components/src"],
+      "@sealdrop/components/icons": ["../../packages/components/src/icons"],
+      "@sealdrop/components/theme": ["../../packages/components/src/theme"]
     }
   },
   "include": ["src/**/*", "../../packages/core/src/types.d.ts"],

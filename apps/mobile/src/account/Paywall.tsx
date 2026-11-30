@@ -1,14 +1,14 @@
 import { useEffect } from 'react'
 import { Platform, StyleSheet, View } from 'react-native'
-import { Button, ExternalLink, useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, ExternalLink, useTheme } from '@sealdrop/components'
+import { CheckIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import {
   WEB_LINK_MAX_LABEL,
   planRows,
   privacyPolicyUrl,
   termsOfServiceUrl
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import { Layout } from '@/src/components'
 import { Text } from '@/src/components/ThemedText'
 import { purchasesReady } from '@/src/lifecycle/purchases'

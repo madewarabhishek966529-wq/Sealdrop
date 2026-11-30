@@ -1,6 +1,6 @@
 import { Linking, Platform } from 'react-native'
-import type { SaveDestination } from '@altersend/domain'
-import { i18nextInstance } from '@altersend/locales'
+import type { SaveDestination } from '@sealdrop/domain'
+import { i18nextInstance } from '@sealdrop/locales'
 import { openDownloadsFolder, openGallery } from '@/modules/media-store'
 import type { ShowToastInput } from '@/src/components/Toast'
 

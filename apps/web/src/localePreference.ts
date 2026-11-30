@@ -2,9 +2,9 @@ import {
   SYSTEM_LOCALE_PREFERENCE,
   normalizeLocalePreference,
   type LocalePreference
-} from '@altersend/locales'
+} from '@sealdrop/locales'
 
-const KEY = 'altersend.locale.preference'
+const KEY = 'sealdrop.locale.preference'
 
 export function getSavedLocalePreference(): LocalePreference {
   try {

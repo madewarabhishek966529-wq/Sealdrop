@@ -14,7 +14,7 @@ Direct link: [Report a vulnerability](https://github.com/denislupookov/altersend
 
 ### Alternative: email
 
-If you can't use GitHub's reporter, email **hello@altersend.com** with:
+If you can't use GitHub's reporter, email **hello@sealdrop.com** with:
 
 - Description of the vulnerability
 - Steps to reproduce

@@ -1,5 +1,5 @@
-import { Button } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@sealdrop/components'
+import { useTranslation } from '@sealdrop/locales'
 import { HeroBackdrop } from '../../../HeroBackdrop'
 import { SectionShell } from '../SectionShell'
 import { PaywallComparison } from './PaywallComparison'

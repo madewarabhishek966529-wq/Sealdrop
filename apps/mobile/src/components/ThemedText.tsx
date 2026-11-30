@@ -4,7 +4,7 @@ import {
   type TextInputProps,
   type TextProps
 } from 'react-native'
-import { useTheme } from '@altersend/components'
+import { useTheme } from '@sealdrop/components'
 
 export function Text({ style, ...props }: TextProps) {
   const { fontFamilyName } = useTheme()

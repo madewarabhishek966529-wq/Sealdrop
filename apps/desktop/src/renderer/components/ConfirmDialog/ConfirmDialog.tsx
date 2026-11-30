@@ -1,4 +1,4 @@
-import { Button, Modal } from '@altersend/components'
+import { Button, Modal } from '@sealdrop/components'
 
 interface ConfirmDialogProps {
   open: boolean

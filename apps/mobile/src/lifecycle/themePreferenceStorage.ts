@@ -2,7 +2,7 @@ import {
   SYSTEM_THEME_PREFERENCE,
   normalizeThemePreference,
   type ThemePreference
-} from '@altersend/components'
+} from '@sealdrop/components'
 import { Directory, File, Paths } from 'expo-file-system'
 
 const DIRNAME = 'altersend'

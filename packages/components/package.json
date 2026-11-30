@@ -1,5 +1,5 @@
 {
-  "name": "@altersend/components",
+  "name": "@sealdrop/components",
   "version": "2.1.0",
   "private": true,
   "type": "module",
@@ -36,10 +36,10 @@
     "./package.json": "./package.json"
   },
   "license": "Apache-2.0",
-  "author": "AlterSend",
+  "author": "Sealdrop",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/denislupookov/altersend.git"
+    "url": "git+https://github.com/madewarabhishek966529-wq/Sealdrop.git"
   },
   "sideEffects": false,
   "scripts": {
@@ -73,7 +73,7 @@
     }
   },
   "dependencies": {
-    "@altersend/domain": "2.1.0",
+    "@sealdrop/domain": "2.1.0",
     "react-strict-dom": "^0.0.55"
   },
   "devDependencies": {

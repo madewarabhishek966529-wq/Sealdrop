@@ -1,6 +1,6 @@
-import { Button } from '@altersend/components'
-import { DownloadIcon, PlayIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@sealdrop/components'
+import { DownloadIcon, PlayIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import { bridgeApi } from '../../api/bridgeApi'
 import { useToast } from '../../components/Toast'
 import { openSettingsPanel } from '../../components/Settings/settingsControl'
@@ -16,7 +16,7 @@ import {
   useReceiveRelayAllowance,
   useRelayUnlocked,
   type ReceiveFileOffer
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 
 function toSafeFileName(name: string): string {
   const base = name.split(/[/\\]/).pop() ?? ''

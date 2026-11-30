@@ -1,5 +1,5 @@
-import { ThemeType, useTheme } from '@altersend/components'
-import { websiteUrl } from '@altersend/domain'
+import { ThemeType, useTheme } from '@sealdrop/components'
+import { websiteUrl } from '@sealdrop/domain'
 import logoOnLight from '../../assets/altersend-logo-dark.png'
 import logoOnDark from '../../assets/altersend-logo.png'
 import { AppearanceToggle } from '../AppearanceToggle'
@@ -12,8 +12,8 @@ export function PageHeader() {
   return (
     <>
       <div className='mb-6 flex w-full max-w-[620px] items-center justify-between sm:hidden'>
-        <a href={websiteUrl} aria-label='AlterSend'>
-          <img src={logo} alt='AlterSend' className='h-7 w-auto object-contain' />
+        <a href={websiteUrl} aria-label='Sealdrop'>
+          <img src={logo} alt='Sealdrop' className='h-7 w-auto object-contain' />
         </a>
         <div className='flex items-center gap-2'>
           <AppearanceToggle />
@@ -26,8 +26,8 @@ export function PageHeader() {
         <LanguageSelect />
       </div>
 
-      <a href={websiteUrl} aria-label='AlterSend' className='mb-[30px] hidden sm:block'>
-        <img src={logo} alt='AlterSend' className='h-8 w-auto object-contain' />
+      <a href={websiteUrl} aria-label='Sealdrop' className='mb-[30px] hidden sm:block'>
+        <img src={logo} alt='Sealdrop' className='h-8 w-auto object-contain' />
       </a>
     </>
   )

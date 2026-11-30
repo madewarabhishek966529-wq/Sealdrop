@@ -62,6 +62,10 @@ async function send<T>(
   method: 'GET' | 'POST' | 'DELETE',
   body?: unknown
 ): Promise<T> {
+  if (!baseUrl) {
+    throw new AccountApiError(NETWORK_ERROR_STATUS, 'Account API is not configured')
+  }
+
   const controller = new AbortController()
   const expiry = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
   let response: Response

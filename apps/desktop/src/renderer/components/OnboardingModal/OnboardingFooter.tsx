@@ -1,4 +1,4 @@
-import { Button, SegmentedProgress } from '@altersend/components'
+import { Button, SegmentedProgress } from '@sealdrop/components'
 
 export interface FooterAction {
   label: string

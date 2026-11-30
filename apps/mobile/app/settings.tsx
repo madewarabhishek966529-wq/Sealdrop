@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import { StyleSheet, View } from 'react-native'
 import { useFocusEffect, useRouter } from 'expo-router'
-import { LOCALE_OPTIONS, useTranslation, type LocalePreference } from '@altersend/locales'
-import { loadPeers, useSubscriptionStore, useTransferStore } from '@altersend/domain'
+import { LOCALE_OPTIONS, useTranslation, type LocalePreference } from '@sealdrop/locales'
+import { loadPeers, useSubscriptionStore, useTransferStore } from '@sealdrop/domain'
 import {
   AppearancePicker,
   MenuGroup,
@@ -10,7 +10,7 @@ import {
   SYSTEM_THEME_PREFERENCE,
   ThemeType,
   useTheme
-} from '@altersend/components'
+} from '@sealdrop/components'
 import {
   GlobeIcon,
   InfoIcon,
@@ -19,7 +19,7 @@ import {
   SmartphoneIcon,
   UserIcon,
   WaypointsIcon
-} from '@altersend/components/icons'
+} from '@sealdrop/components/icons'
 import { Layout } from '@/src/components'
 import {
   getLocalePreferenceSnapshot,

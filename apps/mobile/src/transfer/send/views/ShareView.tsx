@@ -12,7 +12,7 @@ import {
   WEB_LINK_MAX_LABEL,
   type ConnectedDeviceRow,
   type DeviceRenameTarget
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import {
   Button,
   Input,
@@ -21,7 +21,7 @@ import {
   ProTag,
   WaitingRadar,
   useTheme
-} from '@altersend/components'
+} from '@sealdrop/components'
 import {
   CheckIcon,
   ChevronsUpDownIcon,
@@ -31,8 +31,8 @@ import {
   QrCodeIcon,
   LinkIcon,
   ShareIcon
-} from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import { useRouter } from 'expo-router'
 import { useToast } from '@/src/components/Toast'
 import { mediumTap, successTap } from '@/src/haptics'

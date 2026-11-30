@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Button, SegmentedProgress, ThemeType, useTheme } from '@altersend/components'
-import { useSubscriptionStore } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, SegmentedProgress, ThemeType, useTheme } from '@sealdrop/components'
+import { useSubscriptionStore } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { useRouter } from 'expo-router'
 import {
   FlatList,

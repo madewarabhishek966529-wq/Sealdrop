@@ -1,5 +1,5 @@
-import { useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { useTheme } from '@sealdrop/components'
+import { useTranslation } from '@sealdrop/locales'
 import { Image, StyleSheet, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import LoadingSvg from '../../../../assets/loading.svg'
@@ -30,7 +30,7 @@ export function LoadingScreen({ progress = 0 }: LoadingScreenProps) {
       <View style={styles.header}>
         <Image source={brandLogo} style={styles.brandLogo} resizeMode='contain' />
         <Text style={[styles.brandWordmark, { color: theme.colors.colorTextPrimary }]}>
-          AlterSend
+          Sealdrop
         </Text>
       </View>
 

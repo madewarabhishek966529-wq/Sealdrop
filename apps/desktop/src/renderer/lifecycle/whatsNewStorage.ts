@@ -1,4 +1,4 @@
-import type { WhatsNewStorage } from '@altersend/domain'
+import type { WhatsNewStorage } from '@sealdrop/domain'
 
 const KEY = 'altersend.whatsNew.lastSeenVersion'
 

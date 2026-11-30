@@ -1,8 +1,8 @@
 {
   "private": true,
-  "name": "@altersend/mobile",
+  "name": "@sealdrop/mobile",
   "version": "2.1.0",
-  "description": "AlterSend mobile app (React Native / Expo)",
+  "description": "Sealdrop mobile app (React Native / Expo)",
   "main": "expo-router/entry",
   "scripts": {
     "build:packages": "cd ../.. && npm run build:libs",
@@ -26,19 +26,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/denislupookov/altersend.git"
+    "url": "git+https://github.com/madewarabhishek966529-wq/Sealdrop.git"
   },
-  "author": "AlterSend",
+  "author": "Sealdrop",
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/denislupookov/altersend/issues"
+    "url": "https://github.com/madewarabhishek966529-wq/Sealdrop/issues"
   },
-  "homepage": "https://github.com/denislupookov/altersend#readme",
+  "homepage": "https://github.com/madewarabhishek966529-wq/Sealdrop#readme",
   "dependencies": {
-    "@altersend/components": "2.1.0",
-    "@altersend/core": "2.1.0",
-    "@altersend/domain": "2.1.0",
-    "@altersend/locales": "2.1.0",
+    "@sealdrop/components": "2.1.0",
+    "@sealdrop/core": "2.1.0",
+    "@sealdrop/domain": "2.1.0",
+    "@sealdrop/locales": "2.1.0",
     "@expo/ui": "~56.0.25",
     "@expo/vector-icons": "^15.0.2",
     "@sentry/react-native": "^8.21.0",

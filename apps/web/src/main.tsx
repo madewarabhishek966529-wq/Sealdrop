@@ -5,8 +5,8 @@ import {
   applyDocumentTheme,
   getSystemTheme,
   resolveThemePreference
-} from '@altersend/components'
-import { initI18n, resolveLocalePreference } from '@altersend/locales'
+} from '@sealdrop/components'
+import { initI18n, resolveLocalePreference } from '@sealdrop/locales'
 import App from './App'
 import { getBrowserLocales, getSavedLocalePreference } from './localePreference'
 import { getSavedThemePreference, setSavedThemePreference } from './themePreference'

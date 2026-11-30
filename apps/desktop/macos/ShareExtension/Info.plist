@@ -5,15 +5,15 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>AlterSend</string>
+	<string>Sealdrop</string>
 	<key>CFBundleExecutable</key>
-	<string>AlterSendShare</string>
+	<string>SealdropShare</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.altersend.desktop.ShareExtension</string>
+	<string>com.sealdrop.desktop.ShareExtension</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>AlterSend</string>
+	<string>Sealdrop</string>
 	<key>CFBundlePackageType</key>
 	<string>XPC!</string>
 	<key>CFBundleShortVersionString</key>
@@ -39,7 +39,7 @@
 		<key>NSExtensionPointIdentifier</key>
 		<string>com.apple.share-services</string>
 		<key>NSExtensionPrincipalClass</key>
-		<string>AlterSendShare.ShareViewController</string>
+		<string>SealdropShare.ShareViewController</string>
 	</dict>
 </dict>
 </plist>

@@ -1,6 +1,6 @@
-import { LinkRow, Modal, useTheme } from '@altersend/components'
-import { FileIcon, FolderIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { LinkRow, Modal, useTheme } from '@sealdrop/components'
+import { FileIcon, FolderIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 
 interface AddFilesModalProps {
   open: boolean

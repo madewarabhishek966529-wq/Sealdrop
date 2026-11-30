@@ -5,11 +5,11 @@
     "moduleSuffixes": [".native", ".ios", ""],
     "paths": {
       "@/*": ["./*"],
-      "@altersend/core": ["../../packages/core/src"],
-      "@altersend/domain": ["../../packages/domain/src"],
-      "@altersend/components": ["../../packages/components/src"],
-      "@altersend/components/icons": ["../../packages/components/src/icons"],
-      "@altersend/components/theme": ["../../packages/components/src/theme"]
+      "@sealdrop/core": ["../../packages/core/src"],
+      "@sealdrop/domain": ["../../packages/domain/src"],
+      "@sealdrop/components": ["../../packages/components/src"],
+      "@sealdrop/components/icons": ["../../packages/components/src/icons"],
+      "@sealdrop/components/theme": ["../../packages/components/src/theme"]
     }
   },
   "include": [

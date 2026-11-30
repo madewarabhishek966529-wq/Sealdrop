@@ -1,4 +1,4 @@
-import { SegmentedProgress } from '@altersend/components'
+import { SegmentedProgress } from '@sealdrop/components'
 import { StyleSheet, View } from 'react-native'
 
 interface PageIndicatorProps {

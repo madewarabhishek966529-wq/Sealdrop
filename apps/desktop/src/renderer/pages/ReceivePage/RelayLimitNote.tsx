@@ -1,6 +1,6 @@
-import { Button } from '@altersend/components'
-import { NATIVE_RELAY_MAX_LABEL } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button } from '@sealdrop/components'
+import { NATIVE_RELAY_MAX_LABEL } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { TryDirectConnection } from './TryDirectConnection'
 
 interface RelayLimitNoteProps {

@@ -5,7 +5,7 @@ export const TOPIC_AUTH_VERSION = 2
 
 export type TopicAuthRole = 'sender' | 'receiver'
 
-const TOPIC_AUTH_CONTEXT = b4a.from('altersend/topic-auth/v2')
+const TOPIC_AUTH_CONTEXT = b4a.from('sealdrop/topic-auth/v2')
 
 const ROLE_TAG: Record<TopicAuthRole, Uint8Array> = {
   sender: b4a.from([1]),

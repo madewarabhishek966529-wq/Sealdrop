@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
-import { Button, Input } from '@altersend/components'
-import { useDeviceRenameForm } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, Input } from '@sealdrop/components'
+import { useDeviceRenameForm } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { BottomSheet } from '../BottomSheet'
 
 interface DeviceRenameSheetProps {

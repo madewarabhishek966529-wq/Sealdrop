@@ -1,6 +1,6 @@
-import { useTheme } from '@altersend/components'
-import { CheckIcon } from '@altersend/components/icons'
-import type { PlanCell } from '@altersend/domain'
+import { useTheme } from '@sealdrop/components'
+import { CheckIcon } from '@sealdrop/components/icons'
+import type { PlanCell } from '@sealdrop/domain'
 
 interface Props {
   cell: PlanCell

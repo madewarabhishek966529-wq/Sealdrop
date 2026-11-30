@@ -36,15 +36,15 @@ declare global {
     relativePath?: string
   }
 
-  type DownloadFileRequest = import('@altersend/core').DownloadFileRequest
-  type DownloadFilesReply = import('@altersend/core').DownloadFilesReply
-  type DisconnectReply = import('@altersend/core').DisconnectReply
-  type HostReply = import('@altersend/core').HostReply
-  type JoinReply = import('@altersend/core').JoinReply
-  type RendererTransferEvent = import('@altersend/core').RendererTransferEvent
-  type ShareFilesReply = import('@altersend/core').ShareFilesReply
-  type TransferWorkerClient = import('@altersend/core').WorkerClient
-  type TransferMethod = import('@altersend/core').TransferMethod
+  type DownloadFileRequest = import('@sealdrop/core').DownloadFileRequest
+  type DownloadFilesReply = import('@sealdrop/core').DownloadFilesReply
+  type DisconnectReply = import('@sealdrop/core').DisconnectReply
+  type HostReply = import('@sealdrop/core').HostReply
+  type JoinReply = import('@sealdrop/core').JoinReply
+  type RendererTransferEvent = import('@sealdrop/core').RendererTransferEvent
+  type ShareFilesReply = import('@sealdrop/core').ShareFilesReply
+  type TransferWorkerClient = import('@sealdrop/core').WorkerClient
+  type TransferMethod = import('@sealdrop/core').TransferMethod
   type TransferMethodArgs<T extends TransferMethod> = TransferWorkerClient[T] extends (
     ...args: infer Args
   ) => Promise<any>

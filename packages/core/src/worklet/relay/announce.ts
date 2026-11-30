@@ -4,7 +4,7 @@ import { isRelayKey, proTokenFor } from './config'
 import { watchDialOpen, type DialSocket } from '../transfer/connect-progress'
 import { reportRelayBusy, watchRelayStatus } from './status'
 
-const PROTOCOL = 'altersend-pro'
+const PROTOCOL = 'sealdrop-pro'
 
 export function announceProToken(
   socket: unknown,

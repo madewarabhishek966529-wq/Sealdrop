@@ -1,5 +1,5 @@
-import { useTheme } from '@altersend/components'
-import type { PlanRow } from '@altersend/domain'
+import { useTheme } from '@sealdrop/components'
+import type { PlanRow } from '@sealdrop/domain'
 import { Pressable, StyleSheet } from 'react-native'
 import { Text } from '@/src/components/ThemedText'
 

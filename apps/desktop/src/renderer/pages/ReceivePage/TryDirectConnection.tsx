@@ -1,7 +1,7 @@
-import { Button, ExternalLink } from '@altersend/components'
-import { InfoIcon } from '@altersend/components/icons'
-import { reconnectSession } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, ExternalLink } from '@sealdrop/components'
+import { InfoIcon } from '@sealdrop/components/icons'
+import { reconnectSession } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { Popover } from '../../components/Popover'
 import { openSettingsPanel } from '../../components/Settings/settingsControl'
 

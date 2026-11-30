@@ -12,7 +12,7 @@ import {
   useTransferStore,
   type SelectedFile,
   type SendComposeMode
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import {
   DropZoneLink,
   ErrorBanner,
@@ -24,9 +24,9 @@ import {
   Textarea,
   Button,
   useTheme
-} from '@altersend/components'
-import { MessageSquareIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/components'
+import { MessageSquareIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 
 export function SelectFilesView() {
   const { t } = useTranslation(['send', 'common'])

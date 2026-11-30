@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import type { NetworkCheckReply, NetworkStatus } from '@altersend/core'
+import type { NetworkCheckReply, NetworkStatus } from '@sealdrop/core'
 
 export type NetworkCheckState = 'checking' | NetworkStatus
 

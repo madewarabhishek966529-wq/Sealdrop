@@ -1,7 +1,7 @@
-import { Button, Input } from '@altersend/components'
-import { ClipboardIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
-import { ACCOUNT_CODE_DISPLAY_LENGTH } from '@altersend/domain'
+import { Button, Input } from '@sealdrop/components'
+import { ClipboardIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
+import { ACCOUNT_CODE_DISPLAY_LENGTH } from '@sealdrop/domain'
 import { bridgeApi } from '../../../../api/bridgeApi'
 import type { AccountPhaseProps } from './types'
 

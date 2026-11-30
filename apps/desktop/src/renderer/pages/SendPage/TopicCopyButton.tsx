@@ -1,6 +1,6 @@
-import { useTranslation } from '@altersend/locales'
-import { Button, Input } from '@altersend/components'
-import { CheckIcon, CopyIcon } from '@altersend/components/icons'
+import { useTranslation } from '@sealdrop/locales'
+import { Button, Input } from '@sealdrop/components'
+import { CheckIcon, CopyIcon } from '@sealdrop/components/icons'
 
 interface TopicCopyButtonProps {
   topic: string

@@ -1,15 +1,15 @@
 import { useMemo } from 'react'
 import { Linking } from 'react-native'
-import { Button, RelaySettingsCard } from '@altersend/components'
-import { ClipboardIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, RelaySettingsCard } from '@sealdrop/components'
+import { ClipboardIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import {
   relayErrorText,
   relaySettingsLabels,
   relayTestText,
   selfHostSetupUrl,
   useRelaySettings
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 import { Layout } from '@/src/components'
 import { relayStoragePort } from '@/src/lifecycle/relayStorage'
 import { usePasteFromClipboard } from '@/src/hooks/usePasteFromClipboard'

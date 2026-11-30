@@ -6,8 +6,8 @@ import {
   type TransferRPC,
   type TransferWorkerProcess,
   type WorkerClient
-} from '@altersend/core'
-import { isBackgroundTransferActive } from '@altersend/domain'
+} from '@sealdrop/core'
+import { isBackgroundTransferActive } from '@sealdrop/domain'
 import Constants from 'expo-constants'
 import { Directory, Paths } from 'expo-file-system'
 import * as SecureStore from 'expo-secure-store'

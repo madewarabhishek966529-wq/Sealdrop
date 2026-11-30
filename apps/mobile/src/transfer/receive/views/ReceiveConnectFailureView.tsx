@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useRouter } from 'expo-router'
-import { Button } from '@altersend/components'
+import { Button } from '@sealdrop/components'
 import {
   CONNECT_FAILURE_FIX_LABEL,
   clearSession,
@@ -10,8 +10,8 @@ import {
   useSubscriptionStore,
   useTransferStore,
   type ConnectFailureCode
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { errorTap } from '@/src/haptics'
 import ConnectionLostSvg from '../../../../../../assets/connection-lost.svg'
 import { ReceiveStatusView } from './ReceiveStatusView'

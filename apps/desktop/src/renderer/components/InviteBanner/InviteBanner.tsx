@@ -3,10 +3,10 @@ import {
   formatItemsCount,
   useIncomingInvite,
   type IncomingInvite
-} from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
-import { Button } from '@altersend/components'
-import { CheckIcon, CloseIcon, deviceIcon } from '@altersend/components/icons'
+} from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
+import { Button } from '@sealdrop/components'
+import { CheckIcon, CloseIcon, deviceIcon } from '@sealdrop/components/icons'
 import { autoAcceptStoragePort } from '../../lifecycle/autoAcceptStorage'
 import { zLayer } from '../../zLayer'
 

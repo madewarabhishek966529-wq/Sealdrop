@@ -3,7 +3,7 @@ import {
   parseCustomRelayString,
   type CustomRelayInput,
   type RelayStoragePort
-} from '@altersend/domain'
+} from '@sealdrop/domain'
 
 const KEY = 'altersend.relay.enabled'
 

@@ -1,6 +1,6 @@
 import { StyleSheet, View } from 'react-native'
-import { useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { useTheme } from '@sealdrop/components'
+import { useTranslation } from '@sealdrop/locales'
 import { IconButton } from '../IconButton'
 import { Text } from '../ThemedText'
 

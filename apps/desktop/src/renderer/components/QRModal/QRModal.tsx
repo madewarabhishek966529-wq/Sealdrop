@@ -1,6 +1,6 @@
-import { buildJoinUrl } from '@altersend/domain'
-import { Modal } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { buildJoinUrl } from '@sealdrop/domain'
+import { Modal } from '@sealdrop/components'
+import { useTranslation } from '@sealdrop/locales'
 import { QRCode } from '../QRCode'
 
 interface QRModalProps {

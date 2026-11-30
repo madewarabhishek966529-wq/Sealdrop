@@ -1,5 +1,5 @@
-import { ThemeType, useTheme } from '@altersend/components'
-import { useTranslation } from '@altersend/locales'
+import { ThemeType, useTheme } from '@sealdrop/components'
+import { useTranslation } from '@sealdrop/locales'
 import { DemoVideo } from './DemoVideo'
 import { MacWindow } from './MacWindow'
 import { PageHeading } from './PageHeading'

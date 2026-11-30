@@ -79,3 +79,4 @@ build-dir/
 .flatpak-builder/
 test-repo/
 .electron-dist/
+**/.gradle/

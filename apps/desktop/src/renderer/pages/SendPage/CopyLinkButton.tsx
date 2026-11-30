@@ -1,7 +1,7 @@
-import { useTranslation } from '@altersend/locales'
-import { Button, ProTag, useTheme } from '@altersend/components'
-import { CheckIcon, LinkIcon } from '@altersend/components/icons'
-import { formatFileSize, WEB_LINK_MAX_LABEL } from '@altersend/domain'
+import { useTranslation } from '@sealdrop/locales'
+import { Button, ProTag, useTheme } from '@sealdrop/components'
+import { CheckIcon, LinkIcon } from '@sealdrop/components/icons'
+import { formatFileSize, WEB_LINK_MAX_LABEL } from '@sealdrop/domain'
 import { Popover } from '../../components/Popover'
 import { openSettingsPanel } from '../../components/Settings/settingsControl'
 

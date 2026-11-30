@@ -1,8 +1,8 @@
 import React, { PropsWithChildren } from 'react'
 import { StyleSheet, View, type DimensionValue } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { StatusState, useTheme } from '@altersend/components'
-import type { ConnectStatus } from '@altersend/domain'
+import { StatusState, useTheme } from '@sealdrop/components'
+import type { ConnectStatus } from '@sealdrop/domain'
 
 interface ReceiveStatusViewProps {
   status: ConnectStatus

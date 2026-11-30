@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native'
-import { MenuItem, useTheme } from '@altersend/components'
-import { ClipboardIcon, CodeIcon, QrCodeIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { MenuItem, useTheme } from '@sealdrop/components'
+import { ClipboardIcon, CodeIcon, QrCodeIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import { BottomSheet } from '../BottomSheet'
 
 interface AddPairDeviceSheetProps {

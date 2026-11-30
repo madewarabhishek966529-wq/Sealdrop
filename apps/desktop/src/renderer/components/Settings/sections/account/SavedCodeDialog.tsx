@@ -1,4 +1,4 @@
-import { useTranslation } from '@altersend/locales'
+import { useTranslation } from '@sealdrop/locales'
 import { ConfirmDialog } from '../../../ConfirmDialog'
 
 interface SavedCodeDialogProps {

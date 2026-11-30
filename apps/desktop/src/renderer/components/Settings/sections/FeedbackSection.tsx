@@ -1,9 +1,9 @@
 import { useState } from 'react'
-import { Button, FeedbackTypeSelector, Textarea } from '@altersend/components'
-import { SendIcon } from '@altersend/components/icons'
-import type { FeedbackType } from '@altersend/components'
-import { submitFeedback } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, FeedbackTypeSelector, Textarea } from '@sealdrop/components'
+import { SendIcon } from '@sealdrop/components/icons'
+import type { FeedbackType } from '@sealdrop/components'
+import { submitFeedback } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { SectionShell } from './SectionShell'
 
 export function FeedbackSection({ version }: { version: string }) {

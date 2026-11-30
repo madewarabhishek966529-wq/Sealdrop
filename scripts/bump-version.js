@@ -26,11 +26,11 @@ const packages = [
 ]
 
 const internalPackages = [
-  '@altersend/core',
-  '@altersend/locales',
-  '@altersend/domain',
-  '@altersend/components',
-  '@altersend/drive'
+  '@sealdrop/core',
+  '@sealdrop/locales',
+  '@sealdrop/domain',
+  '@sealdrop/components',
+  '@sealdrop/drive'
 ]
 
 for (const rel of packages) {

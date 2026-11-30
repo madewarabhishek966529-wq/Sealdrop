@@ -1,4 +1,4 @@
-import type { AccountModel } from '@altersend/domain'
+import type { AccountModel } from '@sealdrop/domain'
 
 export interface AccountPhaseProps {
   model: AccountModel

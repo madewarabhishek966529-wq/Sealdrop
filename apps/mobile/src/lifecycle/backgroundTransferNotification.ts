@@ -8,8 +8,8 @@ import {
   type RateSample,
   type SenderUploadItem,
   type TransferActivity
-} from '@altersend/domain'
-import { translate } from '@altersend/locales'
+} from '@sealdrop/domain'
+import { translate } from '@sealdrop/locales'
 import {
   INDETERMINATE_PROGRESS,
   type TransferNotificationContent

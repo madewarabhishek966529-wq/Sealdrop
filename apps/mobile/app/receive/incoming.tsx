@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState } from 'react'
 import { View, StyleSheet, Pressable } from 'react-native'
 import { Paths } from 'expo-file-system'
-import { Button, useTheme } from '@altersend/components'
-import { DownloadIcon, InfoIcon, PlayIcon } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+import { Button, useTheme } from '@sealdrop/components'
+import { DownloadIcon, InfoIcon, PlayIcon } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 import { useRouter } from 'expo-router'
 import { uriToPath } from '@/src/api/mobileApi'
 import { ConfirmDialog, Layout, IllustrationLayout } from '@/src/components'
@@ -36,8 +36,8 @@ import {
   useReceiveStep,
   useSubscriptionStore,
   useTransferStore
-} from '@altersend/domain'
-import { clearSession } from '@altersend/domain'
+} from '@sealdrop/domain'
+import { clearSession } from '@sealdrop/domain'
 import { Text } from '@/src/components/ThemedText'
 
 export default function ReceiveIncomingScreen() {

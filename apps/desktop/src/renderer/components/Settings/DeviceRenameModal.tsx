@@ -1,6 +1,6 @@
-import { Button, Input, Modal } from '@altersend/components'
-import { useDeviceRenameForm } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import { Button, Input, Modal } from '@sealdrop/components'
+import { useDeviceRenameForm } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 
 interface DeviceRenameModalProps {
   open: boolean

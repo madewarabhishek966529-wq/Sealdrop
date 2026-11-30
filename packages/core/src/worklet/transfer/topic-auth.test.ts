@@ -12,7 +12,7 @@ describe('topicProof', () => {
   it('hashes context, role, topic, handshake hash and nonce over the raw bytes', () => {
     const expected = b4a.toString(
       crypto.hash([
-        b4a.from('altersend/topic-auth/v2'),
+        b4a.from('sealdrop/topic-auth/v2'),
         b4a.from([2]),
         b4a.from(topic, 'hex'),
         handshake,

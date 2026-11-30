@@ -10,10 +10,10 @@
     "allowJs": true,
     "moduleSuffixes": [".web", ""],
     "paths": {
-      "@altersend/domain": ["../../packages/domain/src"],
-      "@altersend/components": ["../../packages/components/src"],
-      "@altersend/components/icons": ["../../packages/components/src/icons"],
-      "@altersend/components/theme": ["../../packages/components/src/theme"]
+      "@sealdrop/domain": ["../../packages/domain/src"],
+      "@sealdrop/components": ["../../packages/components/src"],
+      "@sealdrop/components/icons": ["../../packages/components/src/icons"],
+      "@sealdrop/components/theme": ["../../packages/components/src/theme"]
     }
   },
   "include": ["src/**/*"],

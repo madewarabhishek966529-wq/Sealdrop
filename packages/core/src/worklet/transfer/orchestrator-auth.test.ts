@@ -80,7 +80,7 @@ afterEach(async () => {
 })
 
 async function createParty(): Promise<Party> {
-  const root = await mkdtemp(join(tmpdir(), 'altersend-auth-'))
+  const root = await mkdtemp(join(tmpdir(), 'sealdrop-auth-'))
   roots.push(root)
   const events: unknown[] = []
   const swarmIndex = swarms.length

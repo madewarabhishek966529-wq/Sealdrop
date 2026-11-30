@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import type { DeviceRenameTarget } from '@altersend/domain'
-import { useTranslation } from '@altersend/locales'
+import type { DeviceRenameTarget } from '@sealdrop/domain'
+import { useTranslation } from '@sealdrop/locales'
 import { useToast } from '@/src/components/Toast'
 
 export const SHEET_TRANSITION_MS = 250

@@ -2,9 +2,9 @@ import {
   SYSTEM_THEME_PREFERENCE,
   normalizeThemePreference,
   type ThemePreference
-} from '@altersend/components'
+} from '@sealdrop/components'
 
-const KEY = 'altersend.theme.preference'
+const KEY = 'sealdrop.theme.preference'
 
 export function getSavedThemePreference(): ThemePreference {
   try {

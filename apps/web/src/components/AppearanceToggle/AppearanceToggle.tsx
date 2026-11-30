@@ -6,9 +6,9 @@ import {
   nextRadioIndex,
   useTheme,
   type ThemePreference
-} from '@altersend/components'
-import { MonitorIcon, MoonIcon, SunIcon, type IconComponent } from '@altersend/components/icons'
-import { useTranslation } from '@altersend/locales'
+} from '@sealdrop/components'
+import { MonitorIcon, MoonIcon, SunIcon, type IconComponent } from '@sealdrop/components/icons'
+import { useTranslation } from '@sealdrop/locales'
 
 const OPTION_ICONS: Record<ThemePreference, IconComponent> = {
   [ThemeType.Light]: SunIcon,

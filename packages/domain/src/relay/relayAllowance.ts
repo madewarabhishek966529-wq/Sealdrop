@@ -1,4 +1,4 @@
-import type { IncomingFileOffer } from '@altersend/core'
+import type { IncomingFileOffer } from '@sealdrop/core'
 import {
   getOfferKey,
   groupReceiveRows,
